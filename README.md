@@ -7,6 +7,7 @@
 - **Live site:** https://nasa-planetarium.github.io/
 - **Development period:** 2026.11.14 – 2026.11.15
 - **Team / Event:** Team Planetarium · NASA Space Apps Challenge 2026 Seoul — *Harmonization of MODIS and VIIRS Hot Spots*
+- **Award:** 🏆 Data Excellence Recognition — NASA Space Apps Challenge Seoul 2026
 
 EMBERLINE combines two NASA satellite fire records — MODIS (since 2000) and VIIRS (since 2012) — into **one consistent monthly series** (measured on the VIIRS S-NPP scale), so you can see where, when, and how much the world is burning across more than twenty years.
 
